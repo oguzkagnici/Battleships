@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+UltimateBattleships.txt
+tests/fixtures/transcript.log

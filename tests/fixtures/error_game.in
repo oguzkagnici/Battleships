@@ -1,0 +1,62 @@
+carrier
+carrier a 1 h
+carrier 11 1 h
+plane 1 1 h
+carrier 1 1 x
+carrier 9 1 h
+carrier 1 1 h
+carrier 1 2 h
+battleship 1 1 h
+battleship 1 2 h
+cruiser 1 3 v
+submarine 5 5 v
+destroyer 10 10 h
+destroyer 9 10 h
+n
+carrier 1 1 h
+battleship 1 2 h
+cruiser 1 3 h
+submarine 1 4 h
+destroyer 1 5 h
+y
+carrier 10 10 v
+carrier 10 6 v
+battleship 1 1 h
+cruiser 1 2 h
+submarine 1 3 h
+destroyer 1 4 h
+y
+x
+11 1
+1 1
+1 1
+2 1
+3 1
+4 1
+1 2
+2 2
+3 2
+1 3
+2 3
+3 3
+1 4
+2 4
+5 5
+done
+1 1
+2 1
+3 1
+4 1
+5 1
+1 2
+2 2
+3 2
+4 2
+1 3
+2 3
+3 3
+1 4
+2 4
+3 4
+1 5
+2 5
